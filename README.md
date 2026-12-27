@@ -4,7 +4,12 @@ Android app that deep-scans any APK (manifest, permissions, dex code,
 native libraries, network endpoints, hidden payloads) and reports what
 it found and what it did not find, with a likely malware-type
 classification. Dangerous access paths can be removed and the APK
-re-signed; Mod/Feature protection keeps app code untouched.
+re-signed. Core rule: remove only dangerous things, make the APK extra
+usable, but mod/premium subscription must not be harmed — Premium-safe
+clean level (default) keeps code, assets, billing, internet and overlay
+untouched and only removes the highest exfiltration permissions, with a
+premium-risk analysis (signature/license/billing/server entitlement)
+before cleaning.
 
 Scanning is fully offline. Internet is used only for this app's own
 update check/download and detection-rules (`rules.json`) updates.
