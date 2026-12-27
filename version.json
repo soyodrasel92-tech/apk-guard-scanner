@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/55d1a73ca7704cf6d46b46002a4559ee7d296277/APKGuardScanner.apk.b64",
-  "notes": "বড় APK (100MB+) crash fix, নতুন virus ধরন চেনা (banking/RAT/dropper), Mod/Feature সুরক্ষা, নতুন logo, in-app update ও rules update।"
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/98e30af0740997773b851b67f3591a0350109448/APKGuardScanner.apk.b64",
+  "notes": "Premium সুরক্ষা: শুধু বিপজ্জনক জিনিস সরবে, mod/premium-এর ক্ষতি হবে না। Premium-safe/Balanced/Deep clean level, premium ঝুঁকি বিশ্লেষণ, কী রাখা হলো তার রিপোর্ট।"
 }
