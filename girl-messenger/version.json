@@ -1,9 +1,9 @@
 {
- "versionCode": 16,
- "versionName": "10.6",
- "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/1e4434d7b7304d2de53d17743b32c51a6f83789b/girl-messenger/GirlMessenger.apk.b64",
+ "versionCode": 17,
+ "versionName": "10.7",
+ "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/c31eeb826759064c6227c82d8efee72ddbe92686/girl-messenger/GirlMessenger.apk.b64",
  "parts": 5,
- "sha256": "6b46b47e56cd4b2efce00fbc0e453e2bd235319a81222ae68bbb188364c4f46b",
- "size": 8780694,
- "notes": "ছবি fix: \"সকালে একটা ইমেজ তৈরি করো\" এখন কাজ করবে (ইমেজ/তৈরি শব্দ বুঝবে), ছবি বানানোর status দেখা যাবে Menu → AI Model-এ, free service ব্যস্ত থাকলে অপেক্ষা করে আবার চেষ্টা + fallback। প্রতিটা মেয়ে আলাদা মানুষ: একই প্রশ্নে আলাদা আলাদা উত্তর, নিজের voice/মত। সব মেয়ে তোমাকে boyfriend হিসেবে দেখবে — স্নেহ, যত্ন, miss করা, হালকা jealousy। Chat/settings/model আগের মতোই থাকবে।"
+ "sha256": "dd91349dea4365ce7168764133efe0aaa13571f22b77e80ce15686966631de29",
+ "size": 8809366,
+ "notes": "Ask AI শক্তিশালী: streaming উত্তর, Stop/Copy/আবার, voice-এ প্রশ্ন + উত্তর পড়ে শোনানো, ছবি পাঠালে বুঝে বলবে + edit, file (txt/pdf) পড়ে উত্তর, reminder (কাল সকাল ৯টায় মনে করিয়ে দিও), বড় structured উত্তর। Icon মোটা/bold করা হয়েছে original-এর মতো। REAL VOICE CALL: call দিলে ও ধরে natural voice-এ কথা বলবে, তুমি বললে শুনে উত্তর দিবে। Message pop sound + ringtone। Schedule call: Settings থেকে সময় দিলে ওই সময়ে ও নিজে call দিবে। Chat/settings/model আগের মতোই থাকবে।"
 }
