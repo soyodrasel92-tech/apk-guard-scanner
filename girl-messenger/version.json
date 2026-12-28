@@ -1,9 +1,9 @@
 {
  "versionCode": 11,
  "versionName": "10.1",
- "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/fb84e77adea3c301aa42a9af5a477ab38bced732/girl-messenger/GirlMessenger.apk.b64",
+ "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/5c86efa5e62d31e8bd31c66631cc4991eae7b80d/girl-messenger/GirlMessenger.apk.b64",
  "parts": 5,
- "sha256": "817d35a8de11f355429d59e63a497fda62a4441195f762460e516d7fbf6029e9",
- "size": 8743830,
- "notes": "Auto update চালু হলো। Messenger-এর মতো UI fix, typing animation, running conversation-এ fast reply। Chat, settings আর model সব আগের মতোই থাকবে।"
+ "sha256": "40e4654b4571305c39262c00a133e17e11ea561b20b26d9d29a25aefdb2a08d7",
+ "size": 8752022,
+ "notes": "Auto update চালু হলো। Messenger-এর মতো UI fix, typing animation, running conversation-এ fast reply, reply কখনো বন্ধ হবে না, serious কথায় serious supportive reply। Chat, settings আর model সব আগের মতোই থাকবে।"
 }
