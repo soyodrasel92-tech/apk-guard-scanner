@@ -1,9 +1,9 @@
 {
- "versionCode": 12,
- "versionName": "10.2",
- "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/e458350a3c91e34120c223c45ea48ef57fcba252/girl-messenger/GirlMessenger.apk.b64",
+ "versionCode": 13,
+ "versionName": "10.3",
+ "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/68ed9c3ee2a428b886077d0fc6de164a81886f9e/girl-messenger/GirlMessenger.apk.b64",
  "parts": 5,
- "sha256": "48215522dc370e93e6ff47301a1a42a8936865129f411516ee032efe97e51d98",
+ "sha256": "a2c5e10b12ab19c71639bea66b13620aeb35bcfe7c555fc341599480823f859e",
  "size": 8752022,
- "notes": "Messenger-এর সাথে মেপে UI same-to-same fix: icon-এর মাপ/রঙ, Message pill, বড় quick emoji, ছবিতে গোল কোণা+share, date style। কথা বলার সময় তোমার topic-এই থাকবে, নিজের মতো অনুভূতি প্রকাশ করবে, অযথা প্রশ্ন করে topic বদলাবে না। Chat, settings আর model সব আগের মতোই থাকবে।"
+ "notes": "Messenger-এর সাথে মেপে UI fix (icon মাপ/রঙ, Message pill, বড় quick emoji, ছবিতে গোল কোণা+share, date style) + কথা বলায় topic anchor: তোমার topic-এই থাকবে, নিজের অনুভূতি প্রকাশ করবে, hi/hello/কেমন আছো বলে topic বদলাবে না। Model না থাকলে chat list-এ একবার জানিয়ে দেবে। Chat, settings, model সব আগের মতোই থাকবে।"
 }
