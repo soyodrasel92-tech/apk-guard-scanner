@@ -1,9 +1,9 @@
 {
- "versionCode": 15,
- "versionName": "10.5",
- "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/a3e1bdd1ebf7771453a5f3dc109c0d1276c99e45/girl-messenger/GirlMessenger.apk.b64",
+ "versionCode": 16,
+ "versionName": "10.6",
+ "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/1e4434d7b7304d2de53d17743b32c51a6f83789b/girl-messenger/GirlMessenger.apk.b64",
  "parts": 5,
- "sha256": "53e67d438ae9efc20ba16721d9cf7f6695f73393e30d1ccaf53a8ce7fa3216a8",
- "size": 8776598,
- "notes": "নতুন: ছবি বানানোর ক্ষমতা (সম্পূর্ণ online, free)। \"tomar chobi dao\" বললে ও নিজের ছবি পাঠাবে, যেকোনো scene বললে (যেমন \"brishtir diner gram er chobi banao\", \"cox's bazar sunset pic dao\") ওইটাই বানিয়ে পাঠাবে — Ask AI chat-এও। ওরা নিজে থেকেও mood বুঝে ছবি পাঠাতে/story দিতে পারবে (Menu → AI Model থেকে বন্ধ করা যায়)। একটা ছবির পর পরেরটার জন্য প্রায় 45 second লাগতে পারে, internet লাগবে। Chat, settings, model সব আগের মতোই থাকবে।"
+ "sha256": "6b46b47e56cd4b2efce00fbc0e453e2bd235319a81222ae68bbb188364c4f46b",
+ "size": 8780694,
+ "notes": "ছবি fix: \"সকালে একটা ইমেজ তৈরি করো\" এখন কাজ করবে (ইমেজ/তৈরি শব্দ বুঝবে), ছবি বানানোর status দেখা যাবে Menu → AI Model-এ, free service ব্যস্ত থাকলে অপেক্ষা করে আবার চেষ্টা + fallback। প্রতিটা মেয়ে আলাদা মানুষ: একই প্রশ্নে আলাদা আলাদা উত্তর, নিজের voice/মত। সব মেয়ে তোমাকে boyfriend হিসেবে দেখবে — স্নেহ, যত্ন, miss করা, হালকা jealousy। Chat/settings/model আগের মতোই থাকবে।"
 }
