@@ -1,9 +1,9 @@
 {
- "versionCode": 13,
- "versionName": "10.3",
- "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/68ed9c3ee2a428b886077d0fc6de164a81886f9e/girl-messenger/GirlMessenger.apk.b64",
+ "versionCode": 14,
+ "versionName": "10.4",
+ "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/d5bb7b7af2b4f7d4c0d577746496eabac1edd3d0/girl-messenger/GirlMessenger.apk.b64",
  "parts": 5,
- "sha256": "a2c5e10b12ab19c71639bea66b13620aeb35bcfe7c555fc341599480823f859e",
- "size": 8752022,
- "notes": "Messenger-এর সাথে মেপে UI fix (icon মাপ/রঙ, Message pill, বড় quick emoji, ছবিতে গোল কোণা+share, date style) + কথা বলায় topic anchor: তোমার topic-এই থাকবে, নিজের অনুভূতি প্রকাশ করবে, hi/hello/কেমন আছো বলে topic বদলাবে না। Model না থাকলে chat list-এ একবার জানিয়ে দেবে। Chat, settings, model সব আগের মতোই থাকবে।"
+ "sha256": "c8b689b5aa972771432861b1b35de5f8e10f2c3f59d193f1c59afc3bf9ca0966",
+ "size": 8760214,
+ "notes": "Smart mode fix: queue-তে 1-3 মিনিট typing দেখিয়ে অপেক্ষা করবে, আগের মতো 30 সেকেন্ডে backup reply দিয়ে দেবে না। Smart mode এখন সব chat-এ একসাথে চালু হয়। একই কথা বারবার বলবে না। নতুন: Menu → AI Model → File থেকে model import (Chrome দিয়ে Dolphin .gguf download করে select করলেই হবে) + browser download link copy button। Chat, settings, model সব আগের মতোই থাকবে।"
 }
