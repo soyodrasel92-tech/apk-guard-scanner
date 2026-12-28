@@ -1,9 +1,9 @@
 {
- "versionCode": 17,
- "versionName": "10.7",
- "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/c31eeb826759064c6227c82d8efee72ddbe92686/girl-messenger/GirlMessenger.apk.b64",
+ "versionCode": 18,
+ "versionName": "10.8",
+ "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/4408daa1208efe9f59e762df384533aa4f29f819/girl-messenger/GirlMessenger.apk.b64",
  "parts": 5,
- "sha256": "dd91349dea4365ce7168764133efe0aaa13571f22b77e80ce15686966631de29",
- "size": 8809366,
- "notes": "Ask AI শক্তিশালী: streaming উত্তর, Stop/Copy/আবার, voice-এ প্রশ্ন + উত্তর পড়ে শোনানো, ছবি পাঠালে বুঝে বলবে + edit, file (txt/pdf) পড়ে উত্তর, reminder (কাল সকাল ৯টায় মনে করিয়ে দিও), বড় structured উত্তর। Icon মোটা/bold করা হয়েছে original-এর মতো। REAL VOICE CALL: call দিলে ও ধরে natural voice-এ কথা বলবে, তুমি বললে শুনে উত্তর দিবে। Message pop sound + ringtone। Schedule call: Settings থেকে সময় দিলে ওই সময়ে ও নিজে call দিবে। Chat/settings/model আগের মতোই থাকবে।"
+ "sha256": "c3cb126f8f2e6e39ba4dd8c2304b5066279930b6404247db08a94c9bfe40c421",
+ "size": 8813462,
+ "notes": "Ringtone ঠিক করা হয়েছে: Messenger-এর মতো মিষ্টি দুই-সুরের call ringtone, message pop শব্দও কাছাকাছি। Settings → Notifications & sounds থেকে নিজের file থেকে call ringtone আর message tone বসাতে পারবে, preview শুনে, reset-ও আছে। Tone app-এর ভেতরে copy হয়ে থাকবে। Chat/settings/model আগের মতোই থাকবে।"
 }
