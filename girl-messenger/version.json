@@ -1,9 +1,9 @@
 {
- "versionCode": 11,
- "versionName": "10.1",
- "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/5c86efa5e62d31e8bd31c66631cc4991eae7b80d/girl-messenger/GirlMessenger.apk.b64",
+ "versionCode": 12,
+ "versionName": "10.2",
+ "apkUrl": "https://raw.githubusercontent.com/soyodrasel92-tech/apk-guard-scanner/e458350a3c91e34120c223c45ea48ef57fcba252/girl-messenger/GirlMessenger.apk.b64",
  "parts": 5,
- "sha256": "40e4654b4571305c39262c00a133e17e11ea561b20b26d9d29a25aefdb2a08d7",
+ "sha256": "48215522dc370e93e6ff47301a1a42a8936865129f411516ee032efe97e51d98",
  "size": 8752022,
- "notes": "Auto update চালু হলো। Messenger-এর মতো UI fix, typing animation, running conversation-এ fast reply, reply কখনো বন্ধ হবে না, serious কথায় serious supportive reply। Chat, settings আর model সব আগের মতোই থাকবে।"
+ "notes": "Messenger-এর সাথে মেপে UI same-to-same fix: icon-এর মাপ/রঙ, Message pill, বড় quick emoji, ছবিতে গোল কোণা+share, date style। কথা বলার সময় তোমার topic-এই থাকবে, নিজের মতো অনুভূতি প্রকাশ করবে, অযথা প্রশ্ন করে topic বদলাবে না। Chat, settings আর model সব আগের মতোই থাকবে।"
 }
